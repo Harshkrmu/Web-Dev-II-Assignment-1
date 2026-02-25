@@ -90,3 +90,14 @@ clearAllBtn.addEventListener("click",()=>{
     <div class=empty-state>No events yet. Add your first event!</div> 
     `
 });
+
+// DOM Manipulation Demo - Key Press Detection
+document.addEventListener("keydown", (event) => {
+    
+    demoContent.innerHTML = `
+        <strong>You pressed:</strong> 
+        <span style="color: blue; font-size: 22px;">
+            ${event.key}
+        </span>
+    `;
+});
